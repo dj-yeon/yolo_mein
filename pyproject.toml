@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav-small-object-ablation"
+version = "0.1.0"
+description = "Reproducible YOLOv8 ablations for UAV small-object detection"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "PyYAML>=6.0",
+  "ultralytics==8.4.66",
+]
+
+[tool.setuptools.packages.find]
+include = ["uav_ablation*"]
+
